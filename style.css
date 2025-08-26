@@ -319,12 +319,14 @@ nav {
 } */
 
 .main-right-aside {
+    background-position: center center;
+    background-size: cover;
     height: 110vh;
     width: auto;
     margin-top: 65px;
     margin-left: 30vw;
     padding: 20px;
-    height: calc(100vh - 195px);
+    /* height: calc(100vh - 195px); */
     overflow-y: auto;
     background-color: rgb(28, 28, 28);
     border-radius: 10px;
@@ -423,7 +425,7 @@ nav {
     height: auto;
 } */
 
-.play-icon  button img {
+.play-icon button img {
     width: 30px;
     height: auto;
 }
@@ -452,7 +454,7 @@ nav {
     /* transition: transform 0.2s ease-in-out; */
 }
 
-.play-show{
+.play-show {
     content: url("./media/playing.svg");
     opacity: 1 !important;
     /* transform: translateY(-15px) !important; */
@@ -622,7 +624,7 @@ nav {
     }
 
     .main-left-aside {
-        left: -100%;
+        left: -160%;
         z-index: 1;
         transition: all 0.3s ease;
         width: 70vw;
@@ -632,7 +634,8 @@ nav {
         margin-left: 0;
         width: 100%;
         border-radius: 0;
-        height: calc(100vh - 190px);
+        /* height: calc(100vh - 190px); */
+        height: 100vh;
     }
 
     .playbar {
@@ -708,4 +711,22 @@ nav {
     .seekbar {
         bottom: 26px;
     }
+}
+
+@media screen and (max-width: 390px) {
+
+    /* .main-right-aside {
+        max-width: 390px;
+        overflow-x: scroll !important;
+        min-height: 669px;
+    } */
+
+    html,
+    body {
+        min-width: 380px;
+        /* Don’t let the content shrink below 380px */
+        overflow-x: auto;
+        /* Show horizontal scrollbar if screen < 380px */
+    }
+
 }
