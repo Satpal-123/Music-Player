@@ -1,0 +1,15 @@
+
+<!-- Rewind 5s Icon -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 24 24" width="40" height="40" 
+     fill="white">
+  <!-- rewind arrow -->
+  <path d="M12 5V2L7 7l5 5V9c2.76 0 5 2.24 5 5
+           s-2.24 5-5 5-5-2.24-5-5H5c0 3.87 3.13 7 
+           7 7s7-3.13 7-7-3.13-7-7-7z"/>
+  <!-- number inside -->
+  <text x="9" y="17" font-size="8" 
+        fill="white" 
+        font-family="Arial" 
+        font-weight="bold">5</text>
+</svg>

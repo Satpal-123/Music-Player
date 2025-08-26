@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="80"
+                                        height="80" class="svg-button">
+                                        <!-- Green circle background -->
+                                        <!-- <circle cx="8" cy="8" r="8" fill="#1DB954" /> -->
+                                        <!-- Black play triangle -->
+                                        <!-- (10,8) → (16,12) → (10,16) -->
+                                        <path d="M6 5 L11 8 L6 11 Z" fill="white" />
+                                    </svg>
