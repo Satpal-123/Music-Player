@@ -484,7 +484,7 @@ nav {
     right: 0;
     border-radius: 10px;
     height: 90px;
-    width: 100%;
+    width: 70%;
     background-color: rgb(49, 49, 42);
     /* border: 1px solid red; */
 
@@ -611,14 +611,14 @@ nav {
 }
 
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     .main-left-aside {
-        left: -100%;
+        left: -170%;
         /* hidden by default on small screens */
     }
 
-    .main-left-aside.active {
+    .main-left-aside .active {
         left: 0;
         /* shown when toggled */
     }
@@ -631,6 +631,7 @@ nav {
     }
 
     .main-right-aside {
+        position: relative;
         margin-left: 0;
         width: 100%;
         border-radius: 0;

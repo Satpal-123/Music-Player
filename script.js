@@ -8,14 +8,12 @@ search_logo_btn.addEventListener("click", function () {
 });
 
 
-
-
-
 //for scoll button at right of each card conatainer
 function scrollCards(Card_Id) {
     const container = document.getElementById(Card_Id);
     container.scrollBy({ left: 340, behavior: "smooth" }); // scroll by card width
 }
+
 //this function will format time in mm:ss format and return time duration
 function formatTime(seconds) {
     const minutes = Math.floor(seconds / 60);
@@ -27,11 +25,6 @@ function formatTime(seconds) {
 
     return `${minStr}:${secStr}`;
 }
-
-
-
-
-// {/* <img id="play" src="./media/play.svg" alt="Play Button" width="60"> */ }.
 
 
 //replay button functionality
@@ -57,15 +50,13 @@ function change_btn() {
 //global variable so that every song play one at a time
 let currentSong = new Audio();
 
-//current song card elements
-let currentSongCard;
-
 async function getAllSongs() {
     let a = await fetch("http://127.0.0.1:3000/songs/");
     songs_text = await a.text();
     console.log(songs_text)
     let div = document.createElement("div");
     div.innerHTML = songs_text;
+    console.log(div)
     let songs = []
     let as = []
     as = div.getElementsByTagName("a");
@@ -76,7 +67,7 @@ async function getAllSongs() {
         }
     }
 
-    // console.log(songs)
+    console.log(songs)
     return songs;
 }
 
@@ -84,15 +75,15 @@ async function getAllSongs() {
 
 //plays music-function
 function playMusic(track, pause = false) {
-    currentSong.src = "/songs/" + track;
+    console.log(track)
+    currentSong.src = "songs/" + track;  
     if (!pause) {
         currentSong.play();
-        play_pause.src = "./media/pause.svg";
-        // currentSongCard.querySelector(".play").classList.toggle("play-show");
-        
+        play_pause.src = "./media/pause.svg";        
     }
     document.querySelector(".songname").innerHTML = track.replaceAll("%20", " ").replace(".mp3", "");
 }
+
 
 //fetch all songs from server and display in card
 async function getSong() {
@@ -110,13 +101,10 @@ async function getSong() {
         console.log(song);
         songListArray =
         {
-            title: song.split("-")[0], artist: song.replaceAll(".mp3", "").split("-")[1], img: "songs/" + song.split("-")[0] + ".jpeg"
+            title: song.split("-")[0], artist: song.replace(".mp3", "").split("-")[1], img: "songs/" + song.split("-")[0] + ".jpeg"
         }
         console.log(songListArray);
-        // .replaceAll(".mp3", "")
-        // console.log(songname);
-        // console.log()
-        // song = decodeURIComponent(song);
+        
         html += `
             <div class="card">
                 <div class="box">
@@ -136,12 +124,6 @@ async function getSong() {
     //Attach event listeners to play songs
     Array.from(document.querySelector(".music_card").getElementsByClassName("card")).forEach(e => {
         e.addEventListener('click', element => {
-            // if (currentSongCard) {  
-            //     currentSongCard.querySelector(".play").classList.remove("play-show");
-            // }
-            // currentSongCard = e;
-            // currentSongCard.querySelector(".play").classList.add("play-show");  
-
             console.log(e.querySelector("h4").innerHTML);
             playMusic(e.querySelector("h4").innerHTML);
 
@@ -152,7 +134,7 @@ async function getSong() {
 
 
     currentSong.addEventListener('timeupdate', function () {
-        // console.log(`${currentSong.currentTime}` / `${currentSong.duration}`);
+      
         document.querySelector(".songTime").innerHTML = formatTime(currentSong.currentTime) + " / " + formatTime(currentSong.duration);
         document.querySelector(".pointer").style.left = (currentSong.currentTime / currentSong.duration) * 100 + "%";
         if (currentSong.ended) {
@@ -188,8 +170,6 @@ async function getSong() {
 
 
 }
-
-
 
 
 getSong();

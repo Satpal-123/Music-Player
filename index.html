@@ -7,10 +7,8 @@
     <title>Spotify - Web Player: Music for everyone</title>
     <link rel="shortcut icon" href="./media/spotify logo.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
-    <link rel="preload" href="./media/hamburger-close.svg" as="image">
-    <!-- <link rel="preload" href="./media/hamburger.svg" as="image"> -->
+    <link rel="prefetch" href="./media/hamburger-close.svg" as="image" type="image/svg+xml">
 
-    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"> -->
 
 </head>
 
@@ -123,50 +121,42 @@
                 </button>
             </div>
         </div>
-        <div class="playbar">
-            <div class="changebar">
-                <div class="songname"></div>
-                <div class="wraping-items">
-                    <div class="rewind-forward-buttons">
-                        <img src="./media/rewind.svg" alt="rewind image">
-                        <img src="./media/forward.svg" alt="forward image">
-                    </div>
-                    <div class="controls">
-                        <div class="previous"><img src="./media/previous.svg" alt="image"></div>
-                        <div class="play">
-                            <img id="play_pause" src="./media/play.svg" alt="image">
-                        </div>
-                        <div class="next"><img src="./media/next.svg" alt="image"></div>
-                    </div>
-                    <div class="more-controls">
-                        <div class="replay-duration">
-                            <div class="replay"><img src="./media/replay.svg" alt="replayimage"></div>
-                            <div class="songTime">00:00 / 05:29</div>
-                        </div>
-                        <div class="volume">
-                            <div class="vulume-button"></div>
-                            <div class="volume-range"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="seekbar">
-                    <div class="pointer"></div>
-                </div>
+        
 
-            </div>
-        </div>
-
-
-
-
-        <!-- </div> -->
-        <!-- </div> -->
-        <script src="script.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-            crossorigin="anonymous"></script>
     </div>
+    <div class="playbar">
+        <div class="changebar">
+            <div class="songname"></div>
+            <div class="wraping-items">
+                <div class="rewind-forward-buttons">
+                    <img src="./media/rewind.svg" alt="rewind image">
+                    <img src="./media/forward.svg" alt="forward image">
+                </div>
+                <div class="controls">
+                    <div class="previous"><img src="./media/previous.svg" alt="image"></div>
+                    <div class="play">
+                        <img id="play_pause" src="./media/play.svg" alt="image">
+                    </div>
+                    <div class="next"><img src="./media/next.svg" alt="image"></div>
+                </div>
+                <div class="more-controls">
+                    <div class="replay-duration">
+                        <div class="replay"><img src="./media/replay.svg" alt="replayimage"></div>
+                        <div class="songTime">00:00 / 05:29</div>
+                    </div>
+                    <div class="volume">
+                        <div class="vulume-button"></div>
+                        <div class="volume-range"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="seekbar">
+                <div class="pointer"></div>
+            </div>
 
+        </div>
+    </div>
+<script src="script.js"></script>
 </body>
 
 </html>
